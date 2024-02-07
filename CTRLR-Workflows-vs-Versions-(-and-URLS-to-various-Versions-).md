@@ -1,0 +1,142 @@
+Successfully built `ctrlr-5.6.0:master` & `CtrlrX-latest:master`
+### Version links?
+- Ran into what I think is a known 'MIDI not implemented' situation with the tip revisions.
+  - for Standalone that is
+  - **Note:** might be that MIDI issue only matters for standalone with VST Host providing ports
+    - so designing PANELS and export to VST are unaffected by lack of MIDI ports in standalone runtime
+- Parsing the board in pursuit of 'due diligence', found 3/4 releases commonly mentioned.
+- The more I look at it the more I'm getting turned around on where to pull code from for the various releases
+  - though I think I understand 2 versions _(that are mentioned less for the various workflows)_
+- **Anyone have links to these versions?**
+
+### Version usage
+- saw some conversations about working around the version limitations, based on needed target
+
+_table under dev_
+| Feature | Operation | mac | pc | Comment |
+| -- | -- | -- | -- | -- |
+| VST3 | PANEL DEV | `5.6.23+`  | `5.6.23+`  |  |
+| VST3 | PANEL EXPORT | `5.6.23+`  | `5.6.23+` | VST3 builds require at least the Ctrlr version moddified by @jmechnich to work properly with xcode. <br/> https://github.com/jmechnich/ctrlr/releases/tag/5.6-f452347 |
+| VST2 | PANEL DEV | PC: `5.3.201` | MAC: `5.3.198` |  |
+| VST2 | PANEL EXPORT | PC: `5.3.201` | MAC: `5.3.198` |  |
+| AU | PANEL DEV | PC: `5.3.201` | MAC: `5.3.198` |  |
+| AU | PANEL EXPORT | PC: `5.3.201` | MAC: `5.3.198` |  |
+| STANDALONE | PANEL EXPORT | PC: `5.3.201` | MAC: `5.3.198` |  |
+| STANDALONE | PANEL EXPORT | PC: `5.3.201` | MAC: `5.3.198` |  |
+| CTRLR | DEV | `CtrlrX-5.6.29` | `CtrlrX-5.6.29` |  |
+|  | PANEL |  |  |  |
+
+- My takeways
+  - VST3: PANEL DEV: `6.0.26` _(to pick up JUCE or other enhancements + stability.. BUT, no MIDI(?))_
+    - requires project rebuild to pick up VST3 instrument names, etc
+  - VST3: PANEL EXPORT: `Ctrlr-5.6.23`,`CtrlrX-5.6.28`
+  - VST2: PANEL DEV: PC: `5.3.201` | MAC: `5.3.198` 
+  - VST2: PANEL EXPORT: PC: `5.3.201` | MAC: `5.3.198`
+  - AU: PANEL DEV: `5.3.201` | MAC: `5.3.198`
+  - AU: PANEL EXPORT: `5.3.201` | MAC: `5.3.198`
+  - STANDALONE: PANEL DEV: `5.3.201` | MAC: `5.3.198`
+  - STANDALONE: PANEL EXPORT: `5.3.201` | MAC: `5.3.198`
+  - CTRLR DEV: Latest development work is at CtrlrX-`5.6.29`
+
+
+
+### Old-Old Official Builds_(ctrlr.org)_
+- https://ctrlr.org/nightly/?C=M;O=D
+### New-Old Official Releases _(github)_
+- https://github.com/RomanKubiak/ctrlr/releases
+
+<hr/>
+
+### Current Tip Revisions [as of 2024-01-29] :
+- ctrlr - `5.6.0`= `5.6.23`
+- CtrlrX - `5.6.28` _(forked from `5.6.23`)_ _( master merge a few days ago )_
+
+
+### Ctrlr Versions
+
+_table under dev_
+
+| Repo | Version | Lua | JUCE | Features | Comment |
+| -- | -- | -- | -- | -- | -- |
+| Ctrlr | `5.3.198` | ???? | ????? | VST2.4,STANDALONE | for MAC |
+| Ctrlr | `5.3.201` | ????,| ????? | VST2.4,STANDALONE | for PC |
+| Ctrlr | `5.6.0` | `5.1.4` | `6.0.8` |  |  |
+| Ctrlr | `5.6.0` | `5.1.4` | `6.0.8` |  |  |
+| Ctrlr | `5.6.23` | `5.1.4` | `6.0.8` |  |  |
+| CtrlrX | `5.6.28` | `5.1.4` | `6.0.8` |  |  |
+| Ctrlr | `6.0.26` | `5.1.4` | `6.0.8` |  |  |
+
+
+- `6.0.26` - _(likely only available as executable binaries)_
+- `5.6.28` _(CtrlrX: master:latest (as of 2024-01-29))_
+  - fork of Ctrlr: 5.6.23
+  - [master branch](https://github.com/damiensellier/CtrlrX)
+  - VST3 support
+- `5.6.23` _(= `5.6.0`)_
+  - [master branch](https://github.com/RomanKubiak/ctrlr)
+
+- `5.6.0`  _(ctrlr - 5.6.0 tag is on commit, not a release)_
+  - VST3 support
+- `5.6.1` _(DMG ONLY release for mac)_
+  - [5.6.0 Release Page](https://github.com/RomanKubiak/ctrlr/releases/tag/5.6.0)
+  - [Ctrlr-5.6.1.dmg](https://github.com/RomanKubiak/ctrlr/releases/download/5.6.0/Ctrlr-5.6.1.dmg)
+- `5.3.201` _(likely only available as executable binaries)_
+  - VST2/Standalone for PC
+- `5.3.198`
+  - VST2/Standalone for MAC
+
+
+# CTRLR 5.6.0: Lua 5.14: References
+- [Lua 5.0] 
+  - [The official Lua site](https://www.lua.org/start.html)
+  - [The official Lua 5.0 HTML manual: Programming in Lua](https://www.lua.org/manual/5.0/)
+  - [The 'official' Lua 5.0 PDF version: Programming in Lua](https://archive.org/details/programminginlua0000ieru)
+- [Lua 5.1.1] 
+  - [Wiley Beginning Lua Programming](https://archive.org/details/manualzilla-id-7144032/mode/2up)
+
+
+
+<hr/>
+### Comments
+
+## CtrlrX - `5.6.29` - new features related to the GUI lookandfeel_v4
+- working on mac/intel
+
+## CtrlrX - `5.6.28` - Canvas/Panel size/scrollbar fix
+- the xlinker to give the extra space required for ilok is always added to the jucer file in the xcode mac settings :
+`-Xlinker -headerpad -Xlinker 800`
+
+## `5.6.23` - VST3
+- If you want VST3, the only option is `5.6.23`, and you will need to recompile it to bake in the plugin name and manufacturer. The binaries are available here - https://godlike.com.au/index.php?id=361
+- Develop in stable version, compile VST3 in this version
+
+### benefits
+#### What are the benefits of `5.6.23`?
+- I only use `5.3.201`. There are documented workarounds for `5.3.201` so it’s very stable for my needs.
+  - That's my question, my experience is that under v`5.3.201` all the scripts on "luaModulatorValueChange" get triggered on panel startup but with v`5.6.23` they do not ???
+- Scripts don’t get triggered on startup using my code in the other post in `5.3.201` for me at least.
+  - … Timer Script "unBlock" does NOT get triggered when your Panel is loaded into v`5.6.23`
+- To trigger the unblock function in `5.6.23` maybe take it out of the hidden uiButton and set the timer in an init() script and make the delay 1000ms or something big?
+#### I'm using `5.6.23` only to generate VST3 Restricted Instances, which I have now got to work, but that's a whole different topic!
+- In the end I have a `5.6.23` specific panel where I just do something very similar to running the Timer from the init() script like you say, and that seems to work fine.
+- It just seems a fundamental difference in the way the 2 versions work and wondered if anyone else had noticed?
+#### testing it
+- I just tried creating a simple panel with a function that sets a uiSlider to value 127. The function doesn't seem to trigger at all when I load the panel like it would in `5.3.201`
+  - Exactly, fundamentally different behaviour on Panel Load!
+
+
+## `6.0.26` - Stable for development
+- If you are building VST3 with this, I recommend developing with `6.0.26` which is more stable. `5.6.23` will crash without showing why, unless you manually invoke functions in protected space using Assert. Once code is working, test it in `5.6.23` and then render out your VST3's
+
+## `5.3.201`/5.3.198 - stable releases
+- If you just want AU, standalone and VST2, then `5.3.201`/5.3.198 is the way to go.
+
+## `5.6.23` and `6.0.26` - \n
+- The main differences are that `5.6.23` and `6.0.26` require an extra option "\n" at the end of writeFileAsText and they won't allow tables to be used as inputs to make MIDI messages. You need to cast them as memoryBlocks first (or convert to strings)
+
+## #162 
+https://github.com/RomanKubiak/ctrlr/discussions/162
+- Yes, you see it right. I was confudsed too, Roman explained it somewhere but I don't know where exactly. Version numbering got back from 6.x to 5.5. The newest v5.6.x tries to make the transition to JUCE v6.x so it is still in early state. For me v5.5.9 has some problems too, so I suggest staying on 5.3.201 or 6.0.26 for now.
+- As I said on another thread I got bitten by this a year ago. 6.x changed the APIs. I developed a few panels. Hit a snag. "You should use 5.31". Ok ... bummer much of my code no longer works.
+I will keep saying this until someone kindly tells me how to checkout a specific version - but if you build from source as I do on the Pi it isnt clear what one is building.
+- I could be one of the guys who recommended v5.3.201. For a long time 5.3.201 looked like the only choice as developement got stuck in about 2017. Upgrade to new JUCE versions introduced more bugs than features. It looks a bit different now. I think v5.6 could develop to a mature state and could become the new preferred choice. It's cool that some other C++ developers are contributing to the project.
