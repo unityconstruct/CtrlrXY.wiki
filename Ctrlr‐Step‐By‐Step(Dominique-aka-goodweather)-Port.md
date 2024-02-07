@@ -66,6 +66,7 @@ Appendix B......................................................................
 - Install Ctrlr by downloading it from the ctrlr.org web site (you need to search for the last version by date and operating system). 
 ![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/3f821fb4-4de4-4d79-a78d-d4366436f711)
 - Then download the panel(s) of your choice. In my case it is the Moog Minitaur panel created by Stoner and I’ll refer to that one from now on.
+
 ![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/c50ab2bd-5405-4323-9485-15de20397087)
 
 ## Starting Ctrlr and creating a new panel
@@ -231,7 +232,6 @@ We will now add 4 tabs and adjust a few layout parameters:
 ![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/07fbb390-c58e-4747-969b-b0683e8d3fd9)
 ![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/ebfcd1a2-75ca-41ff-b412-56ab6d7b1fa3)
 
-
 ## Adding a momentary button
 - A momentary button is for example a one frame button that will cycle through different values each time it is pressed.
 - Right click on the panel grid and select `Add component --> Buttons --> uiImageButton`
@@ -260,9 +260,9 @@ Osc2=85
 - With a momentary mode button, the button values are cycled row by row and the button is hidden when pressed without the need of a blank frame.
 
 # Step 4 - Sending Midi data
-Understanding the Midi specifications of your device
-Of course you are building this panel to interact with your device through Midi. Usually all devices’ manuals do include a Midi specifications section, more or less well documented.
-Typically you will interact through CC (Control Change), NRPN (Non Registered Parameter Numbers) or Sysex (System Exclusive) messages.
+## Understanding the Midi specifications of your device
+- Of course you are building this panel to interact with your device through Midi. Usually all devices’ manuals do include a Midi specifications section, more or less well documented.
+- Typically you will interact through CC (Control Change), NRPN (Non Registered Parameter Numbers) or Sysex (System Exclusive) messages.
 `Control Change messages` (CC) belongs to the Channel Voice family of messages. They are made of 3 bytes with n=channel number (0-15), c=controller number (0-127) and v=controller value (0-127) as:
 ```
 | Status byte | Data byte | Data byte |
