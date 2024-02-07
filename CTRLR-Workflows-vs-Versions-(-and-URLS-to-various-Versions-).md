@@ -162,3 +162,42 @@ RE: CTRLR DEV
 i'm sure community grows tired of such lines of inquiry, so secondarily looking to aggregate the topic so future inquiry can be satisfied with a URL (a la Build Guides). Think I saw a NICE WIKI on CtrlrX, that might make a nice home for it... if not, I can fork and do all this there so folks aren't getting pinged on it.
 
 <hr/>
+## CtrlrX `5.6.28`
+> Hi @unityconstruct , you're spot on.
+> Most people working with VST2.4 only and standalone usually stick to 5.3.198 for mac and 5.3.201 for PC.
+> Releasing VST2 plugins requires having the old SDK license agreement with steinberg.
+
+> For anyone releasing VST3 the only way to go is with 5.6.23 and above.
+> Releasing VST3 requires the current VST3 license agreement from Steinberg, it's just a matter of sending a signed pdf to them and you'll receive it countersigned a few days after and you'll be good to go.
+> https://steinbergmedia.github.io/vst3_dev_portal/resources/VST3_License_Agreement.pdf
+
+> VST3 builds require at least the Ctrlr version moddified by @jmechnich to work properly with xcode.
+> https://github.com/jmechnich/ctrlr/releases/tag/5.6-f452347
+
+> My version CtrlrX base on @jmechnich 5.6.23 is currently at v5.6.28 and has new features and bug fixes. The changelog is on the fork home page.
+> https://github.com/damiensellier/CtrlrX
+
+> Enjoy!
+
+<hr/>
+## iLok for OSX PACE copy protection
+> One other consideration that's important to me is the iLok linker code for OSX to support PACE copy protection.
+> One other thing I have noticed with VST3's built from the original 5.6.23 is there is an issue with the canvas and panel size in Windows. Has this been sorted in your latest CtrlrX version? I'm looking at doing some Windows VST3 builds again, and looking at the best current version to compile?
+> I applaud all the development going on, I'm just struggling with which version is the best for VST3's right now.
+
+
+<hr/>
+## `5.6.28`, `5.6.29`
+[588](https://github.com/RomanKubiak/ctrlr/discussions/588)
+> Hi, the xlinker to give the extra space required for ilok is always added to my jucer file in the xcode mac settings :
+> -Xlinker -headerpad -Xlinker 800
+
+<img src="https://private-user-images.githubusercontent.com/55164385/303018644-8b451dc6-671f-4d4c-a040-d89e87f537c5.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDczNDQ5MDQsIm5iZiI6MTcwNzM0NDYwNCwicGF0aCI6Ii81NTE2NDM4NS8zMDMwMTg2NDQtOGI0NTFkYzYtNjcxZi00ZDRjLWEwNDAtZDg5ZTg3ZjUzN2M1LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAyMDclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMjA3VDIyMjMyNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWYzYmRiNThiYjNlOTMwZjY3Y2QxOWRkMjY2N2I0NDc1MmYwZjMwOTU0YjM1MzBkNjBmNGYyMmY3N2Y4MWQ5ODEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.HFPHTalhhYKIoEgD8hc3EuJ_yTORGjVcv93nW0QdPag" />
+> xlinker
+> The canvas and panel size (showing scrollers) have been fixed in my version 5.6.28. https://github.com/RomanKubiak/ctrlr/discussions/588. please Confirm this is what you're talking about.
+> I released new version 5.6.29 with new features related to the GUI lookandfeel_v4, it's in test right now, it's working on mac intel and needs further testing on other port.
+
+<hr/>
+
+<hr/>
+
