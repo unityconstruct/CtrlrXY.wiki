@@ -2,6 +2,8 @@
 ##### Using the Moog Sub37 as example
 ###### Original Author: Dominique aka goodweather
 ###### v1.3 - 2016-03-31
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/5292f3af-2996-4cb5-ac2c-acf47537d3e3)
+
 Note: the content of this Step by step document is at the moment only based on my
    understanding of Ctrlr. If errors in understanding, just let me know 
 
@@ -62,15 +64,15 @@ Appendix B......................................................................
 
 ## Installation
 - Install Ctrlr by downloading it from the ctrlr.org web site (you need to search for the last version by date and operating system). 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/3f821fb4-4de4-4d79-a78d-d4366436f711)
 - Then download the panel(s) of your choice. In my case it is the Moog Minitaur panel created by Stoner and I’ll refer to that one from now on.
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/c50ab2bd-5405-4323-9485-15de20397087)
 
 ## Starting Ctrlr and creating a new panel
 - Start Ctrlr and open the Minitaur panel. Woaw! So nice!
 - Select `Panel --> Panel Mode` to display the properties of all elements. To come back in normal mode, just select Panel Mode again (or Ctrl-E)
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/8f8f22ca-e1c4-4edc-a7e9-53f3504b3c2e)
 
 - Under File, select New Panel to create your new panel.
 - Enter some properties in the Properties panel visible on the right side:
@@ -80,12 +82,12 @@ Appendix B......................................................................
   - `Panel - Version MAJOR and Version MINOR`: set it to 0.1 (0 for major and 1 for minor)
   - `Panel - Vendor, Panel - Device`: Manufacturer and Device names
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/b9e4badd-01b8-4df9-9022-b0481fd5f6d7)
 
 ## Saving your panel
 - Under `File`, select `Save` or `Save As` to save your panel. A file with .panel as extension will be created (it is an XML file).
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/2845d8a4-1bff-451a-97db-884c76036d85)
 
 - As always, it is better to perform too many saves than losing some work! Use the versioning proposed, save names are adapted and proposed automatically.
 
@@ -96,7 +98,7 @@ Appendix B......................................................................
   - .bpanel - Binary
   - .bpanelz - Binary compressed (the best way to share on the net, smallest and loads quick)
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/954d92a7-322c-483c-b5b6-266133a1215c)
 
 # Step 2 - Adding some tabs and the main panel
 - In Ctrlr all components have parent modulators (in fact a component is embedded within a modulator). Modulators have properties and components have properties.
@@ -104,11 +106,11 @@ Appendix B......................................................................
 ## The uiTabs component
 - Right click on the panel grid and select `Add component --> Groups and views --> uiTabs`
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/bbeaadde-9aa8-4fa7-83b0-e9d5d3c54d49)
 
 - You should see a component called “modulator-2”. Click on it to select it. The property panel on the right side will now show the uiTabs properties.
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/d05e526a-fcca-430c-9ef8-badbcab7f5b7)
 
 - Scroll through the property panel and read the different properties to have an idea of the many fine tuning possibilities.
 
@@ -124,23 +126,23 @@ We will now add 4 tabs and adjust a few layout parameters:
 - `Component - Tabs orientation`: TabsAtBottom. The positioning of the tabs labels.
 - `Component - Tab text font (current)`: bold ON. The font of the selected tab labels.
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/9e49a151-d5dc-46b2-be1f-8edba4c921cc)
 
 ## Background panel images
 - You may keep the panel background as plain color but another possibility is to find an existing panel layout (if possible without any button) on internet.
 - For the Sub37 I found the actual panel on the Moog Music site and also a panel made by a Sub37 owner to register his patches. I took the Moog Music panel and adjusted it by removing the Programming and Arpeggiator sections from the left and the Output section from the right (this may evolve during the life cycle of this project).
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/03df72c3-34b4-4fda-a6a3-f72d2a9ad12b)
 
 - Before being able to use an image in the panel it is needed to upload it in `Resources`. On the right side of the property panel, vertically, click on the `Resources tab` then upload your panel image(s) by clicking on the `Add button`.
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/335b1d4c-b967-45f4-999b-ee9b66cd40f7)
 
 - Now, go back to the `General tab` of the property panel and use the image(s) as background for tab(s):
   - `Component generic - Background image`: select the background image for each tab. For me, the Sub37 back panel in the tab Sub37 Editor. I’ll see later on for the other tabs.
   - Resize the panel (white area)and the uiTabs modulator (orange border) by moving the mouse on their borders and dragging the border until you reach a good size for your tab/panel
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/cac31cde-7bc2-4af4-af14-ed0e448536ba)
 
 # Step 3 - Adding buttons
 ## Button images concept
@@ -151,10 +153,10 @@ We will now add 4 tabs and adjust a few layout parameters:
 
 #### Examples (the 3 first ones from Stoner’s Minitaur panel):
 
-<IMAGE>
-<IMAGE>
-<IMAGE>
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/107a9584-2415-4474-ad06-5ab724961659)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/a336e905-3110-4246-aeb3-860bccfab308)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/12b08ef4-170a-4ef1-adbb-022ddc4fd420)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/d42b41f7-a94f-44d6-8266-99cecc5e5baf)
 
 - The first image is an extract of a 127 frames 80x10160 pixels image (10160=127x80), the second one a triple state button, the third and last ones ON-OFF toggle switches.
 - The last one has been done by taking actual pictures from my Sub37 then by tweaking with different image editing software. To be honest, the most difficult part was to size the two images to get exactly the same button size and to position them exactly at 25-75% of the height and 50% of the width (use rules!). This is required to have the frame concept working fine as you need to specify the frame size in the properties.
@@ -164,7 +166,7 @@ We will now add 4 tabs and adjust a few layout parameters:
 ## Adding a rotary button
 - Right click on the panel grid and select `Add component --> Sliders --> uiImageSlider`
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/ab41f8fb-5b40-4b5c-b188-6dd93768ac2c)
 
 - As before, set different properties:
   - `Modulator - Name`: give a name to the modulator; for example btnAmpAttack (I saw a post from Atom advising to keep names to max 8 characters in the case the panel is used as VST - to check)
@@ -175,7 +177,7 @@ We will now add 4 tabs and adjust a few layout parameters:
   - `Component generic - Frame height`: 80 (the height of each frame)
   - `Component generic - Image frame orientation`: vertical (if you assembled your frames vertically)
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/c4bf572f-62a0-4e0a-a926-fe7edaa52097)
 
   - `Component - Slider style`: RotaryVerticalDrag
   - `Component - Minimum value`: 0
@@ -195,7 +197,7 @@ We will now add 4 tabs and adjust a few layout parameters:
 ## The modulator list window
 - If modulators are part of a group and with their position and size locked, it is not possible to select them directly. To be able to modify their properties and select them individually, select `Panel --> Modulator list` from the top menu then click on the modulator you want to modify. The panel properties will show the corresponding properties that you can directly edit as in a table.
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/b2a04ef1-f50a-48dd-ac95-93ff0cb0fcf0)
 
 ## Copy/Paste buttons
 - To quicker reproduce buttons, it is possible to use a classical `Copy/Paste`.
@@ -204,15 +206,15 @@ We will now add 4 tabs and adjust a few layout parameters:
 - Position them where needed. Position and size is visible in the `Component generic - Position and size` property (xpos, ypos, horizontal size, vertical size).
 - Don’t forget to adapt the `Modulator - Name and Component generic - Visible name` properties for each new button! Use different and topic related names.
 
-<IMAGE>
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/8a12a9a3-7510-4e42-a82c-e3da0cc9e81c)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/6d1efcb9-ab04-4b5b-b70a-dd6265ce31b4)
 
 ## Adding a toggle button
 - A toggle button is for example a two frames button that will be dark or illuminated at each click.
 - Right click on the panel grid and select `Add component --> Buttons --> uiImageButton`
 
-<IMAGE>
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/ffc12afe-9221-417d-94db-9ec0e2ff4b77)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/f12a0663-6f54-4e2c-8090-fabfc9a4a73d)
 
 - As before, set different properties:
   - Modulator - Name: give a name to the modulator; for example btnOsc2HardSync
@@ -226,16 +228,16 @@ We will now add 4 tabs and adjust a few layout parameters:
   - `Component - Button values`: False True (one value by row)
 - With a normal mode button, the button values are cycled row by row and the frames displayed one by one.
 
-<IMAGE>
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/07fbb390-c58e-4747-969b-b0683e8d3fd9)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/ebfcd1a2-75ca-41ff-b412-56ab6d7b1fa3)
 
 
 ## Adding a momentary button
 - A momentary button is for example a one frame button that will cycle through different values each time it is pressed.
 - Right click on the panel grid and select `Add component --> Buttons --> uiImageButton`
 
-<IMAGE>
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/9f6dff1e-17a3-478a-baa8-f6df89990e68)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/e0ddc969-b722-4f9b-82e3-a28cb5eaf6e7)
 
 - As before, set different properties:
   - `Modulator - Name`: give a name to the modulator; for example btnMod2Osc
@@ -308,33 +310,33 @@ Typically you will interact through CC (Control Change), NRPN (Non Registered Pa
   - `MIDI - MIDI controller number`: the NRPN number
   - `MIDI - Multi Message list`: CC,ByteValue,MSB7bitValue,99,-2:CC,ByteValue,LSB7bitValue,98,-2:CC,ByteValue,MSB7bitValue,6,-1:CC,ByteValue,LSB7bitValue,38,-1
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/b03fd51a-57cb-4e3e-98db-30d2f7540c4c)
 
 ## The MIDI monitor
 - To analyze the Midi inputs/outputs it is valuable to display the Midi monitor available in the Ctrlr menu `Tools-->MIDI Monitor`.
 - Under `View`, select what data you would like to monitor (Midi channel, Device, CC number, value...) and enable/disable either Midi output (red - from Ctrlr to your device) or Midi input (green - from your device to Ctrlr).
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/b440299a-7bd6-471e-ad1c-9d322fef0923)
 
 ## Setting Ctrlr to send data and testing
 - Start your device then select it and its MIDI channel with the Ctrlr menu `MIDI-->Output-->Device` and `MIDI-->Output-->Channel`. A green message will be displayed at the bottom of Ctrlr if the connection is established and this will be confirmed by a happy face in the menu as shown below.
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/e274837f-7e2a-4d9b-a5bd-a9313f767424)
 
 - To have Ctrlr controlling your device, you must also set your device in the `Controller` section (need to understand why - read different things on the forum but not enough to be sure of what to explain)
 - http://ctrlr.org/forums/topic/midi-device-settings-controllerin-device/
 - For now, one of the Ctrlr users “Stoner” added this code to Ctrlr so that the Controller device does the same thing that the Input device does. MIDI In/Out will be used for communicating with the device the panel is created for, while the Controller device will be used to map “custom” MIDI events on the Controller device to modulators/components in the panel, it will come with a “MIDI Learn” function 
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/9dcfb964-8416-4194-a1a5-36016e1fc168)
 
 - As you are busy and if wished/needed you do the same for the Input section.
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/e5d6c8d9-89ad-410d-9df5-b8fec508ecd6)
 
 - Switch panel mode to leave the Editing mode with `Panel --> Panel Mode`
 - Select the Attack time rotary button and move it. Messages should be sent and be visible in the MIDI monitor window:
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/6c85cefa-cce0-4fbf-a983-89db56994482)
 
 - You can also perform this test without an actual hardware device `but` a Midi output device and channel `must` be selected.
 - Of course, you can now check the sound of your synthesizer. It should have a different attack...
@@ -369,24 +371,27 @@ Osc2=85
   - `MIDI - MIDI Channel`: 1
   - `MIDI - MIDI controller number`: 88 (this is of course specific to our example)
 
-  <IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/e5696345-5161-4db8-9799-74afe862eb3e)
 
 
 - Create the LED for Osc1 and Osc2 with uiImageButton components named `ledMod2Osc1Pitch` and `ledMod2Osc2Pitch` as described in Step 4 (toggle button, a led image with 2 frames - off and on, value 0 and 1).
 
-<IMAGE>
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/6c6e0658-a4a4-4727-b04a-4c5609ea86d6)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/75455e6a-6cd8-404e-a811-d2c7fe1a474f)
 
 - As leds shouldn’t be activated by the user, it is good to set the following properties to ON:
   - `Component generic - Component size and position is locked`: ON
   - `Component generic - Component is disabled`: ON
 - Select `Panel -->Lua Editor` in the Ctrlr menu to open the window where you will be able to organize and edit your Lua programs.
 
-<IMAGE>
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/e2879935-97ec-468e-9d28-d8a0c9a442c1)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/30f54cca-e78c-41f9-bd9b-ef15638bf7dd)
 
 - It is good to directly take the habit to well organize your programs. Right-click on the LUA folder and select `Add group` to create a new folder called Panel methods (for example).
 - Select the Panel methods folder and select `Add method` to add a new empty method called `Mod2OscSelect`
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/62fe34a2-3a7a-4aac-ba14-5f6c27ff23f6)
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/a313c61b-ef44-4ff8-bad1-04c903db413c)
+
 - Select the `MOD2OscSelect` method then by double clicking display it in the editor window. Copy the following code then paste it by replacing the existing empty function.
 ```lua
    --
@@ -424,11 +429,11 @@ Osc2=85
 - Depending on the value, the two leds are set On or Off. It is the setting of the modulator and the Midi CC settings that secures sending the corresponding Midi value 0, 43 or 85.
 - Save and compile your Lua method by selecting `File-->Save and compile`. It should look like this:
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/acc96766-6385-4951-92e1-b62c3a978cf0)
 
 - Select the button and select the Mod2OscSelect method in the pulldown of the `Modulator - Called when the modulator value changes` property
 
-<IMAGE>
+![image](https://github.com/unityconstruct/CtrlrXY/assets/40268430/e49c71aa-695f-4fc4-8f92-2c15c1fec7d6)
 
 
 # Appendix A
