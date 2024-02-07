@@ -140,3 +140,25 @@ https://github.com/RomanKubiak/ctrlr/discussions/162
 - As I said on another thread I got bitten by this a year ago. 6.x changed the APIs. I developed a few panels. Hit a snag. "You should use 5.31". Ok ... bummer much of my code no longer works.
 I will keep saying this until someone kindly tells me how to checkout a specific version - but if you build from source as I do on the Pi it isnt clear what one is building.
 - I could be one of the guys who recommended v5.3.201. For a long time 5.3.201 looked like the only choice as developement got stuck in about 2017. Upgrade to new JUCE versions introduced more bugs than features. It looks a bit different now. I think v5.6 could develop to a mature state and could become the new preferred choice. It's cool that some other C++ developers are contributing to the project.
+
+<hr/>
+
+RE: CTRLR DEV
+### I imagine there are at least 2 'active' tips various peeps are on: 
+- 5.6+: for VST3/JUCE6.0.8, MIDI support disabled during the migration
+- <5.6: for everything else
+- CtrlrX seemed to have most recent updates
+- 6.x: no idea where this is, what features are involved, or known issues rendering it tailored to a specific purpose.
+
+### why I ask
+- want to be able to build each project involved in the various workflows, to ensure I can make these available as needed
+  - might want/need to patch/tweak projects to integrate features/fixes the community surfaces
+- initially just want to develop panels until that's mastered - or minimally grasped _(thinking LUA & design patterns)_
+- in the event I get up to speed and want to put hands on the CTRLR code
+  - want to help myself by doing it in the correct project based on workflow/target
+  - help the community & not spam boards with redundant stuff that's already been addressed
+  - if I have something a value to add, it would be in the same project/version others are actively working in/on
+
+i'm sure community grows tired of such lines of inquiry, so secondarily looking to aggregate the topic so future inquiry can be satisfied with a URL (a la Build Guides). Think I saw a NICE WIKI on CtrlrX, that might make a nice home for it... if not, I can fork and do all this there so folks aren't getting pinged on it.
+
+<hr/>
