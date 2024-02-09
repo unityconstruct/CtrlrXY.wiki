@@ -9,7 +9,7 @@ class_<CtrlrCustomComponent, CtrlrComponent>("CtrlrCustomComponent")
 class_<DragAndDropSourceDetails>("DragAndDropSourceDetails")
 ```
 
-| method 
+| method | call |
 | - | - |
 | getDescription | DragAndDropSourceDetails::getDescription |
 | getSourceComponent | DragAndDropSourceDetails::getSourceComponent |
@@ -229,7 +229,7 @@ class_<CtrlrPanelCanvas,Component>("CtrlrPanelCanvas")
 ```cpp
 class_<CtrlrPanelCanvasLayer, bases<Component, CtrlrLuaObject> >("CtrlrPanelCanvasLayer")
 ```
-| method 
+| method | call |
 | - | - |
 | moveUp | CtrlrPanelCanvasLayer::moveUp |
 | moveDown | CtrlrPanelCanvasLayer::moveDown |
