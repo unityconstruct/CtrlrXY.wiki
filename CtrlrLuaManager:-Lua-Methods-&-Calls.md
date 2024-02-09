@@ -1,6 +1,38 @@
 # Lua Methods & Calls
 
-### CtrlrModulator: CtrlrLuaModulator.cpp
+- Lists Exposed Lua Methods, what they call and the filename location
+
+### CtrlrCustomComponent::wrapForLua | CtrlrLuaManager.cpp
+
+```cpp
+class_<CtrlrCustomComponent, CtrlrComponent>("CtrlrCustomComponent")
+class_<DragAndDropSourceDetails>("DragAndDropSourceDetails")
+```
+
+| method 
+| - | - |
+| getDescription | DragAndDropSourceDetails::getDescription |
+| getSourceComponent | DragAndDropSourceDetails::getSourceComponent |
+| getLocalPositionX | DragAndDropSourceDetails::getLocalPositionX |
+| getLocalPositionY | DragAndDropSourceDetails::getLocalPositionY |
+
+### CtrlrLuaMultiTimer::wrapForLua | CtrlrLuaManager.cpp
+
+```cpp
+class_<CtrlrLuaMultiTimer>("CtrlrLuaMultiTimer")
+```
+
+| method | call |
+| - | - |
+| setCallback | CtrlrLuaMultiTimer::setCallback |
+| startTimer | CtrlrLuaMultiTimer::startTimer |
+| isRegistered | CtrlrLuaMultiTimer::isRegistered |
+| stopTimer | CtrlrLuaMultiTimer::stopTimer |
+| isTimerRunning | CtrlrLuaMultiTimer::isTimerRunning |
+| getTimerInterval | CtrlrLuaMultiTimer::getTimerInterval |
+
+
+### CtrlrModulator::wrapForLua | CtrlrLuaManager.cpp
 
 ```cpp
 class_<CtrlrModulator, CtrlrLuaObject>("CtrlrModulator")
@@ -34,42 +66,25 @@ class_<CtrlrModulator, CtrlrLuaObject>("CtrlrModulator")
 | getLuaName | CtrlrModulator::getName |
 | getModulatorName | CtrlrModulator::getName |
 
-### CtrlrLuaMultiTimer: CtrlrLuaMultiTimer.cpp
-
+#### CtrlrModulator::wrapForLua->CtrlrModulatorValue Enum | CtrlrLuaManager.cpp
 ```cpp
-class_<CtrlrLuaMultiTimer>("CtrlrLuaMultiTimer")
+.enum_("CtrlrModulatorValue")
 ```
 
-| method | call |
+| id | value |
 | - | - |
-| setCallback | CtrlrLuaMultiTimer::setCallback |
-| startTimer | CtrlrLuaMultiTimer::startTimer |
-| isRegistered | CtrlrLuaMultiTimer::isRegistered |
-| stopTimer | CtrlrLuaMultiTimer::stopTimer |
-| isTimerRunning | CtrlrLuaMultiTimer::isTimerRunning |
-| getTimerInterval | CtrlrLuaMultiTimer::getTimerInterval |
+| initialValue | 0 |
+| changedByHost | 1 |
+| changedByMidiIn | 2 |
+| changedByMidiController | 3 |
+| changedByGUI | 4 |
+| changedByLua | 5 |
+| changedByProgram | 6 |
+| changedByLink | 7 |
+| changeByUnknown | 8 |
 
-### CtrlrLuaObject: CtrlrLuaObject.cpp
 
-```cpp
-class_<CtrlrLuaObject>("CtrlrLuaObject")
-```
-
-| method | call |
-| - | - |
-| getPropertyInt | CtrlrLuaObject::getPropertyInt |
-| getPropertyDouble | CtrlrLuaObject::getPropertyDouble |
-| getPropertyString | CtrlrLuaObject::getPropertyString |
-| setPropertyInt | CtrlrLuaObject::setPropertyInt |
-| setPropertyColour | CtrlrLuaObject::setPropertyColour |
-| setPropertyDouble | CtrlrLuaObject::setPropertyDouble |
-| setPropertyString | CtrlrLuaObject::setPropertyString |
-| removeProperty | CtrlrLuaObject::removeProperty |
-| setProperty | (CtrlrLuaObject::*)(const Identifier &, const var &, const bool))&CtrlrLuaObject::setProperty |
-| getProperty | CtrlrLuaObject::getProperty |
-| getObjectTree | CtrlrLuaObject::getObjectTree |
-
-### CtrlrLuaPanel: CtrlrLuaPanel.cpp
+### CtrlrPanel::wrapForLua | CtrlrLuaManager.cpp
 
 ```cpp
 class_<CtrlrPanel, CtrlrLuaObject>("CtrlrPanel")
@@ -127,9 +142,11 @@ class_<CtrlrPanel, CtrlrLuaObject>("CtrlrPanel")
 | getLibrary | CtrlrPanel::getCtrlrMIDILibrary |
 | getCtrlrMIDILibrary | CtrlrPanel::getCtrlrMIDILibrary |
 
-### CtrlrPanel::CtrlrPanelFileType Enum
+#### CtrlrPanel::wrapForLua->CtrlrPanelFileType Enum | CtrlrLuaManager.cpp
 
-- CtrlrPanelFileType
+```cpp
+.enum_("CtrlrPanelFileType")
+```
 
 | id | value|
 | - | - |
@@ -140,7 +157,60 @@ class_<CtrlrPanel, CtrlrLuaObject>("CtrlrPanel")
 | PanelFileExport | 4 |
 
 
-### CtrlrPanelCanvas::wrapForLua : CtrlrLuaPanelCanvas.cpp
+#### CtrlrPanel::wrapForLua->CtrlrNotificationType Enum | CtrlrLuaManager.cpp
+
+```cpp
+.enum_("CtrlrNotificationType")
+```
+
+| id | value|
+| - | - |
+| NotifySuccess | (uint8)NotifySuccess |
+| NotifyFailure | (uint8)NotifyFailure |
+| NotifyInformation | (uint8)NotifyInformation |
+| NotifyWarning | (uint8)NotifyWarnin |
+
+#### CtrlrPanel::wrapForLua->CtrlrByteEncoding Enum | CtrlrLuaManager.cpp
+
+```cpp
+.enum_("CtrlrByteEncoding")
+```
+| id | value|
+| - | - |
+| EncodeNormal | (uint8)EncodeNormal |
+| EncodeMSBFirst | (uint8)EncodeMSBFirst |
+| EncodeLSBFirst | (uint8)EncodeLSBFirst |
+| EncodeDSI | (uint8)EncodeDS |
+
+#### CtrlrPanel::wrapForLua->CtrlrByteSplit Enum | CtrlrLuaManager.cpp
+
+```cpp
+.enum_("CtrlrByteSplit")
+```
+
+| id | value|
+| - | - |
+| SplitNone | (uint8)SplitNone |
+| Split4Bits | (uint8)Split4Bits |
+| Split7Bits | (uint8)Split7Bits |
+| Split8Bits | (uint8)Split8Bit |
+
+#### CtrlrPanel::wrapForLua->CtrlrInstance Enum | CtrlrLuaManager.cpp
+
+```cpp
+.enum_("CtrlrInstance")
+```
+
+| id | value|
+| - | - |
+| InstanceSingle | (uint8)InstanceSingle |
+| InstanceMulti | (uint8)InstanceMulti |
+| InstanceSingleRestriced | (uint8)InstanceSingleRestriced |
+| InstanceSingleEngine | (uint8)InstanceSingleEngine |
+| InstanceMultiEngine | (uint8)InstanceMultiEngine |
+| InstanceSingleRestrictedEngine | (uint8)InstanceSingleRestrictedEngin |
+
+### CtrlrPanelCanvas::wrapForLua | CtrlrLuaManager.cpp
 
 ```cpp
 class_<CtrlrPanelCanvas,Component>("CtrlrPanelCanvas")
@@ -154,7 +224,7 @@ class_<CtrlrPanelCanvas,Component>("CtrlrPanelCanvas")
 | getNumLayers | CtrlrPanelCanvas::getNumLayers |
 | getLayerName | CtrlrPanelCanvas::getLayerName |
 
-### CtrlrPanelCanvasLayer: CtrlrLuaPanelCanvasLayer.cpp
+### CtrlrPanelCanvasLayer:wrapForLua | CtrlrLuaManager.cpp
 
 ```cpp
 class_<CtrlrPanelCanvasLayer, bases<Component, CtrlrLuaObject> >("CtrlrPanelCanvasLayer")
@@ -163,8 +233,9 @@ class_<CtrlrPanelCanvasLayer, bases<Component, CtrlrLuaObject> >("CtrlrPanelCanv
 | - | - |
 | moveUp | CtrlrPanelCanvasLayer::moveUp |
 | moveDown | CtrlrPanelCanvasLayer::moveDown |
+| setCustomLookAndFeel | (void (CtrlrPanelCanvasLayer::*)(const luabind::object &)) &CtrlrPanelCanvasLayer::setCustomLookAndFeel |
 
-### CtrlrPanelEditor: CtrlrLuaPanelEditor.cpp
+### CtrlrPanelEditor::wrapForLua | CtrlrLuaManager.cpp
 
 ```cpp
 class_<CtrlrPanelEditor, CtrlrLuaObject>("CtrlrPanelEditor")
@@ -176,7 +247,9 @@ class_<CtrlrPanelEditor, CtrlrLuaObject>("CtrlrPanelEditor")
 | getHeight | CtrlrPanelEditor::getHeight |
 | getCanvas | CtrlrPanelEditor::getCanvas |
 
-### CtrlrLuaUtils: CtrlrLuaUtils.cpp
+<hr/>
+
+### CtrlrLuaUtils::wrapForLua | CtrlrLuaUtils.cpp
 
 ```cpp
 class_<CtrlrLuaUtils>("CtrlrLuaUtils")
@@ -190,8 +263,39 @@ class_<CtrlrLuaUtils>("CtrlrLuaUtils")
 | infoWindow | CtrlrLuaUtils::infoWindow |
 | questionWindow | CtrlrLuaUtils::questionWindow |
 | openFileWindow | CtrlrLuaUtils::openFileWindow |
+| openMultipleFilesWindow | CtrlrLuaUtils::openMultipleFilesWindow |
 | saveFileWindow | CtrlrLuaUtils::saveFileWindow |
 | getDirectoryWindow | CtrlrLuaUtils::getDirectoryWindow |
 | askForTextInputWindow | CtrlrLuaUtils::askForTextInputWindow |
 | getMidiInputDevices | CtrlrLuaUtils::getMidiInputDevices |
 | getMidiOutputDevices | CtrlrLuaUtils::getMidiOutputDevices |
+| getVersionMajor | CtrlrLuaUtils::getVersionMajor |
+| getVersionMinor | CtrlrLuaUtils::getVersionMinor |
+| getVersionRevision | CtrlrLuaUtils::getVersionRevision |
+| getVersionString | CtrlrLuaUtils::getVersionString |
+| getPi | CtrlrLuaUtils::getPi |
+
+
+<hr/>
+
+### CtrlrLuaObject::wrapForLua | CtrlrLuaObject.cpp
+
+```cpp
+class_<CtrlrLuaObject>("CtrlrLuaObject")
+```
+
+| method | call |
+| - | - |
+| getPropertyInt | CtrlrLuaObject::getPropertyInt |
+| getPropertyDouble | CtrlrLuaObject::getPropertyDouble |
+| getPropertyString | CtrlrLuaObject::getPropertyString |
+| setPropertyInt | CtrlrLuaObject::setPropertyInt |
+| setPropertyColour | CtrlrLuaObject::setPropertyColour |
+| setPropertyDouble | CtrlrLuaObject::setPropertyDouble |
+| setPropertyString | CtrlrLuaObject::setPropertyString |
+| removeProperty | CtrlrLuaObject::removeProperty |
+| setProperty | (CtrlrLuaObject::*)(const Identifier &, const var &, const bool))&CtrlrLuaObject::setProperty |
+| getProperty | CtrlrLuaObject::getProperty |
+| getObjectTree | CtrlrLuaObject::getObjectTree |
+
+<hr/>
