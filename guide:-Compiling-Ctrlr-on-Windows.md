@@ -1,6 +1,6 @@
 # Compiling Ctrlr: For Windows 10
 
-- Ported from PDF _(author unknown)_
+#### Ported from a wonderfully crafted PDF by author `Sjoerd W Bijleveld`
 
 - This document describes the steps I took to compile Ctrlr with Visual Studio 2019 on Windows 10.
 - Disclaimer: I’m primarily a Mac/Apple user, so I’m probably not able to answer typical technical Windows/Visual Studio questions.
