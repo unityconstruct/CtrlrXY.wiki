@@ -104,7 +104,7 @@ end
 3. _`(the third parameter does not have a name and i have no idea what it is, maybe it’s similar to the third property about methods)`_
 
 
-#### HumanFly:
+### HumanFly:
 – Called when a button value changes
 – increment count
 ```lua
@@ -115,7 +115,7 @@ function increment2(value)
 end
 ```
 
-#### what is missing? this doesn’t do anything.
+### what is missing? this doesn’t do anything.
 - ANSWER goodweather: 
 - You are not doing anything with the arg “value” so you can remove it.
 - Are you sure count has a value?
@@ -135,7 +135,7 @@ console(tostring(any_variable))
   - if you add a line `console(tostring(iBank))` in the code you will see 12 in the console window
   - if your panel is open and that you ran different things then you can open the console window and type a console statement in the bottom part to check 
 
-#### AAN/UIT goodweather
+### AAN/UIT goodweather
 - Build an image with 2 frames (one picture for On then one for Off).
 - Use a `uiImageButton modulator`.
 - Value 0 will display first image, value 1 will display the second image
