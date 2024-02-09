@@ -1,5 +1,4 @@
-# lua methods
-
+# Lua Methods & Calls
 
 ### CtrlrModulator: CtrlrLuaModulator.cpp
 
